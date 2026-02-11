@@ -1,1 +1,67 @@
-{}
+{
+  "default": {
+    "hero_title": "Your Platform",
+    "hero_subtitle": "Transforming Businesses in the Digital Age",
+    "about_paragraphs": [
+      "At Your Platform, we believe that businesses should focus on what they do best. That's why we offer a comprehensive range of business services designed to help your company thrive in today's fast-paced environment.",
+      "Our team of experienced professionals has years of combined experience in helping businesses like yours achieve their goals.",
+      "We understand the importance of building strong relationships with our clients, which is why we always put their needs first."
+    ],
+    "service_ cards": [
+      {
+        "title": "Website Setup",
+        "desc": "Get a professional-looking website up and running in no time. Our team of experts will work closely with you to design and develop a website that reflects your brand's unique identity."
+      },
+      {
+        "title": "Business Support",
+        "desc": "Don't let the day-to-day tasks hold you back from focusing on what matters most - growing your business. Leave it to us. Our team of experts will handle everything from bookkeeping to marketing, so you can focus on what you do best."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What services do you offer?",
+        "a": "We offer website setup and business support services."
+      },
+      {
+        "q": "How long does it take to set up a website?",
+        "a": "The time it takes to set up a website varies depending on the complexity of the project. We will provide you with a detailed timeline during our initial consultation."
+      },
+      {
+        "q": "What if I'm not satisfied with your services?",
+        "a": "We understand that sometimes things don't work out as planned. If you're not satisfied with our services, please contact us and we'll do our best to resolve the issue amicably."
+      },
+      {
+        "q": "How do I contact you?",
+        "a": "You can reach us at [your email address] or call us at [your phone number]."
+      }
+    ],
+    "seo_title": "Your Platform | Business Services",
+    "seo_description": "Transforming businesses in the digital age with our comprehensive range of business services. From website setup to business support, we've got you covered.",
+    "contact_blurb": "Ready to take your business to the next level? Contact us today to schedule a consultation and discover how Your Platform can help you achieve your goals."
+  },
+  "brand1": {
+    "hero_title": "Brand One Sdn Bhd",
+    "hero_subtitle": "",
+    "about_paragraphs": [
+      ""
+    ],
+    "service_ cards": [
+      {
+        "title": "Digital Marketing",
+        "desc": ""
+      },
+      {
+        "title": "Web Design",
+        "desc": ""
+      },
+      {
+        "title": " Automation",
+        "desc": ""
+      }
+    ],
+    "faq": [],
+    "seo_title": "",
+    "seo_description": "",
+    "contact_bblurb": ""
+  }
+}
