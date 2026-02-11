@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block content %}
+  <div class="card">
+    <h1>Contact</h1>
+    <p><b>Email:</b> <a href="mailto:{{ email }}">{{ email }}</a></p>
+    <p><b>Phone:</b> <a href="tel:{{ phone }}">{{ phone }}</a></p>
+    <p><b>Address:</b> {{ address }}</p>
+    <p class="muted">We aim to respond within 1–2 business days.</p>
+  </div>
+{% endblock %}

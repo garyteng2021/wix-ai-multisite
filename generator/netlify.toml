@@ -1,0 +1,7 @@
+[build]
+  publish = "dist"
+  command = "python generator/build.py"
+
+[[edge_functions]]
+  function = "tenant-router"
+  path = "/*"

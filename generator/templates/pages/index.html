@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>{{ ai.hero_title }}</h1>
+<p>{{ ai.hero_subtitle }}</p>
+
+<div class="card">
+<h2>Services</h2>
+{% for s in ai.service_cards %}
+<b>{{ s.title }}</b>
+<p>{{ s.desc }}</p>
+{% endfor %}
+</div>
+
+<div class="card">
+<h2>FAQ</h2>
+{% for f in ai.faq %}
+<b>{{ f.q }}</b>
+<p>{{ f.a }}</p>
+{% endfor %}
+</div>
+{% endblock %}

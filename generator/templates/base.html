@@ -1,0 +1,24 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>{{ ai.seo_title }}</title>
+  <meta name="description" content="{{ ai.seo_description }}">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body { font-family: Arial; margin:40px; }
+    nav a { margin-right:10px; }
+    .card { margin:20px 0; padding:20px; border:1px solid #ddd; border-radius:10px;}
+  </style>
+</head>
+<body>
+<nav>
+  <a href="/">Home</a>
+  <a href="/about/">About</a>
+  <a href="/contact/">Contact</a>
+  <a href="/privacy/">Privacy</a>
+  <a href="/terms/">Terms</a>
+</nav>
+{% block content %}{% endblock %}
+</body>
+</html>

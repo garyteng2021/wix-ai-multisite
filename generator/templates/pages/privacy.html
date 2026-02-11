@@ -1,0 +1,76 @@
+{% extends "base.html" %}
+{% block content %}
+  <div class="card">
+    <h1>Privacy Policy</h1>
+    <p class="muted">Effective date: {{ effective_date }}</p>
+
+    <h2>1. Overview</h2>
+    <p>
+      This Privacy Policy explains how {{ business_name }} ("we", "us", "our") collects, uses, discloses,
+      and protects personal information when you visit or use this website.
+    </p>
+
+    <h2>2. Information We Collect</h2>
+    <ul>
+      <li><b>Contact information</b>: such as name, email, phone number when you contact us.</li>
+      <li><b>Usage data</b>: such as pages viewed, browser type, approximate location, and device information.</li>
+      <li><b>Cookies</b>: small files to help improve site functionality and analytics.</li>
+    </ul>
+
+    <h2>3. How We Use Information</h2>
+    <ul>
+      <li>To respond to inquiries and provide customer support.</li>
+      <li>To operate and improve the website and its content.</li>
+      <li>To monitor security and prevent fraud or abuse.</li>
+      <li>To comply with legal obligations where applicable.</li>
+    </ul>
+
+    <h2>4. Cookies</h2>
+    <p>
+      We may use cookies or similar technologies for basic functionality and analytics. You can control cookies
+      through your browser settings. Some features may not work properly if cookies are disabled.
+    </p>
+
+    <h2>5. Sharing & Disclosure</h2>
+    <p>We may share your information with:</p>
+    <ul>
+      <li><b>Service providers</b> who help us operate the website (e.g., hosting, analytics), under appropriate safeguards.</li>
+      <li><b>Legal authorities</b> if required by law, court order, or to protect rights and safety.</li>
+    </ul>
+
+    <h2>6. Data Retention</h2>
+    <p>
+      We retain personal information only as long as necessary for the purposes described in this policy,
+      unless a longer retention period is required or permitted by law.
+    </p>
+
+    <h2>7. Security</h2>
+    <p>
+      We take reasonable measures to protect personal information. However, no method of transmission over the Internet
+      is 100% secure.
+    </p>
+
+    <h2>8. Your Rights</h2>
+    <p>
+      Depending on your location and applicable laws, you may have rights to request access, correction, deletion,
+      or restriction of your personal information. To make a request, contact us using the details below.
+    </p>
+
+    <h2>9. Children</h2>
+    <p>
+      This website is not intended for children under the age required by local law. We do not knowingly collect
+      personal information from children.
+    </p>
+
+    <h2>10. Contact Us</h2>
+    <p>
+      If you have any questions about this Privacy Policy, contact:
+    </p>
+    <ul>
+      <li><b>{{ business_name }}</b>{% if company_legal_name %} ({{ company_legal_name }}){% endif %}</li>
+      <li><b>Email:</b> <a href="mailto:{{ email }}">{{ email }}</a></li>
+      <li><b>Phone:</b> <a href="tel:{{ phone }}">{{ phone }}</a></li>
+      <li><b>Address:</b> {{ address }}, {{ country }}</li>
+    </ul>
+  </div>
+{% endblock %}

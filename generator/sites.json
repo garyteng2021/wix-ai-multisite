@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "default",
+    "business_name": "Your Platform",
+    "industry": "business services",
+    "country": "Malaysia",
+    "tone": "modern and trustworthy",
+    "services": ["Website Setup", "Business Support"]
+  },
+  {
+    "slug": "brand1",
+    "business_name": "Brand One Sdn Bhd",
+    "industry": "marketing agency",
+    "country": "Malaysia",
+    "tone": "friendly and energetic",
+    "services": ["Digital Marketing", "Web Design", "Automation"]
+  }
+]
